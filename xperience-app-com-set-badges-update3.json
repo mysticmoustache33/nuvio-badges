@@ -235,6 +235,30 @@
       "borderColor": "#FFBBDEFB"
     },
     {
+      "id": "v-imax-e-2",
+      "groupId": "imax",
+      "name": "IMAX Enhanced",
+      "pattern": "(?i)\\bimax[\\s._-]?enhanced\\b",
+      "imageURL": "https://cdn.xperience-app.com/badges/kingsize/imax/imax-enhanced-black.webp",
+      "isEnabled": true,
+      "tagColor": "#FFFFD500",
+      "tagStyle": "filled",
+      "textColor": "#FF000000",
+      "borderColor": "#FFFFD500"
+    },
+    {
+      "id": "v-imax-2",
+      "groupId": "imax",
+      "name": "IMAX",
+      "pattern": "(?i)^(?=.*\\bimax\\b)(?!.*\\bimax[\\s._-]?enhanced\\b)",
+      "imageURL": "https://cdn.xperience-app.com/badges/kingsize/imax/imax-black.webp",
+      "isEnabled": true,
+      "tagColor": "#FF176BE8",
+      "tagStyle": "filled",
+      "textColor": "#FF000000",
+      "borderColor": "#FF176BE8"
+    },    
+    {
       "id": "remux-1",
       "groupId": "gms",
       "name": "REMUX 1",
@@ -689,30 +713,6 @@
       "tagStyle": "filled",
       "textColor": "#FF000000",
       "borderColor": "#FFE64141"
-    },
-    {
-      "id": "v-imax-e-2",
-      "groupId": "imax",
-      "name": "IMAX Enhanced",
-      "pattern": "(?i)\\bimax[\\s._-]?enhanced\\b",
-      "imageURL": "https://cdn.xperience-app.com/badges/kingsize/imax/imax-enhanced-black.webp",
-      "isEnabled": true,
-      "tagColor": "#FFFFD500",
-      "tagStyle": "filled",
-      "textColor": "#FF000000",
-      "borderColor": "#FFFFD500"
-    },
-    {
-      "id": "v-imax-2",
-      "groupId": "imax",
-      "name": "IMAX",
-      "pattern": "(?i)^(?=.*\\bimax\\b)(?!.*\\bimax[\\s._-]?enhanced\\b)",
-      "imageURL": "https://cdn.xperience-app.com/badges/kingsize/imax/imax-black.webp",
-      "isEnabled": true,
-      "tagColor": "#FF176BE8",
-      "tagStyle": "filled",
-      "textColor": "#FF000000",
-      "borderColor": "#FF176BE8"
     },
     {
       "id": "v-dv-hdr10p",
