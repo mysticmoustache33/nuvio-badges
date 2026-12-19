@@ -790,7 +790,7 @@
       "id": "v-hdr",
       "groupId": "gv",
       "name": "HDR",
-      "pattern": "(?i)^(?!.*\\b(?:dv|dovi|dolby[\\s._-]?vision)\\b)(?!.*\\bhdr[\\s._-]?10)(?=.*\\b(?:hdr|hlg)\\b)",
+      "pattern": "(?i)^(?=.*\\b(?:dv|dovi|dolby[\\s._-]*vision)\\b)(?=.*\\b(?:hdr|hlg)\\b)(?!.*\\bhdr[\\s._-]*10)",
       "imageURL": "https://cdn.xperience-app.com/badges/kingsize/visual/hdr-black.webp",
       "isEnabled": true,
       "tagColor": "#FF2EB853",
